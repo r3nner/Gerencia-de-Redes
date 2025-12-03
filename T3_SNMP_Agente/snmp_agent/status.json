@@ -1,0 +1,200 @@
+{
+    "targetNetwork": "auto",
+    "silentMode": false,
+    "scannerRunning": false,
+    "lastScanStart": "2025-12-02 09:25:54",
+    "lastScanEnd": "2025-12-02 09:27:04",
+    "nextScanInSeconds": 148,
+    "scansPerformedTotal": 7,
+    "lastScanDeviceCount": 13,
+    "devices": [
+        {
+            "ip": "10.1.1.1",
+            "mac": "00:14:4f:28:4f:ee",
+            "status": "online",
+            "manufacturer": "Oracle Corporation",
+            "role": "Roteador",
+            "firstSeen": "2025-12-02 09:25:54",
+            "ttl": 64,
+            "snmpName": "",
+            "snmpDescription": "",
+            "openPorts": [],
+            "discoveryTime": "2025-12-02 09:25:54"
+        },
+        {
+            "ip": "10.1.1.20",
+            "mac": "58:25:75:2a:8a:3c",
+            "status": "online",
+            "manufacturer": "HUAWEI TECHNOLOGIES ",
+            "role": "Servidor Web",
+            "firstSeen": "2025-12-02 09:25:54",
+            "ttl": 254,
+            "snmpName": "",
+            "snmpDescription": "",
+            "openPorts": [
+                80,
+                443
+            ],
+            "discoveryTime": "2025-12-02 09:25:54"
+        },
+        {
+            "ip": "10.1.1.21",
+            "mac": "58:25:75:2a:8a:41",
+            "status": "online",
+            "manufacturer": "HUAWEI TECHNOLOGIES ",
+            "role": "Servidor Web",
+            "firstSeen": "2025-12-02 09:25:54",
+            "ttl": 254,
+            "snmpName": "",
+            "snmpDescription": "",
+            "openPorts": [
+                80,
+                443
+            ],
+            "discoveryTime": "2025-12-02 09:25:54"
+        },
+        {
+            "ip": "10.1.1.22",
+            "mac": "58:25:75:2a:8a:42",
+            "status": "online",
+            "manufacturer": "HUAWEI TECHNOLOGIES ",
+            "role": "Servidor Web",
+            "firstSeen": "2025-12-02 09:25:54",
+            "ttl": 254,
+            "snmpName": "",
+            "snmpDescription": "",
+            "openPorts": [
+                80,
+                443
+            ],
+            "discoveryTime": "2025-12-02 09:25:54"
+        },
+        {
+            "ip": "10.1.1.88",
+            "mac": "d8:32:14:27:7d:17",
+            "status": "online",
+            "manufacturer": "Tenda Technology Co.",
+            "role": "Roteador",
+            "firstSeen": "2025-12-02 09:25:54",
+            "ttl": 64,
+            "snmpName": "",
+            "snmpDescription": "",
+            "openPorts": [],
+            "discoveryTime": "2025-12-02 09:25:54"
+        },
+        {
+            "ip": "10.1.1.135",
+            "mac": "b8:27:eb:e1:be:a4",
+            "status": "online",
+            "manufacturer": "Raspberry Pi Foundat",
+            "role": "Roteador",
+            "firstSeen": "2025-12-02 09:25:54",
+            "ttl": 64,
+            "snmpName": "",
+            "snmpDescription": "",
+            "openPorts": [
+                22
+            ],
+            "discoveryTime": "2025-12-02 09:25:54"
+        },
+        {
+            "ip": "10.1.1.89",
+            "mac": "90:72:40:01:de:c7",
+            "status": "online",
+            "manufacturer": "Apple, Inc.",
+            "role": "Host",
+            "firstSeen": "2025-12-02 09:25:54",
+            "ttl": 255,
+            "snmpName": "",
+            "snmpDescription": "",
+            "openPorts": [],
+            "discoveryTime": "2025-12-02 09:25:54"
+        },
+        {
+            "ip": "10.1.1.224",
+            "mac": "00:e0:53:49:1d:12",
+            "status": "online",
+            "manufacturer": "CELLPORT LABS, INC.",
+            "role": "Roteador",
+            "firstSeen": "2025-12-02 09:25:54",
+            "ttl": 64,
+            "snmpName": "",
+            "snmpDescription": "",
+            "openPorts": [
+                22
+            ],
+            "discoveryTime": "2025-12-02 09:25:54"
+        },
+        {
+            "ip": "10.1.1.228",
+            "mac": "10:ff:e0:01:d5:c6",
+            "status": "online",
+            "manufacturer": "GIGA-BYTE TECHNOLOGY",
+            "role": "Servidor Web",
+            "firstSeen": "2025-12-02 09:25:54",
+            "ttl": 64,
+            "snmpName": "",
+            "snmpDescription": "",
+            "openPorts": [
+                22,
+                80,
+                443
+            ],
+            "discoveryTime": "2025-12-02 09:25:54"
+        },
+        {
+            "ip": "10.1.1.231",
+            "mac": "b8:27:eb:7a:98:61",
+            "status": "online",
+            "manufacturer": "Raspberry Pi Foundat",
+            "role": "Roteador",
+            "firstSeen": "2025-12-02 09:25:54",
+            "ttl": 64,
+            "snmpName": "",
+            "snmpDescription": "",
+            "openPorts": [
+                22
+            ],
+            "discoveryTime": "2025-12-02 09:25:54"
+        },
+        {
+            "ip": "10.1.1.243",
+            "mac": "90:72:40:01:de:c7",
+            "status": "unresponsive",
+            "manufacturer": "Apple, Inc.",
+            "role": "Host",
+            "firstSeen": "2025-12-02 09:25:54",
+            "ttl": 0,
+            "snmpName": "",
+            "snmpDescription": "",
+            "openPorts": [],
+            "discoveryTime": "2025-12-02 09:25:54"
+        },
+        {
+            "ip": "10.1.1.82",
+            "mac": "90:0f:0c:cd:d2:0b",
+            "status": "unresponsive",
+            "manufacturer": "CLOUD NETWORK TECHNO",
+            "role": "Host",
+            "firstSeen": "2025-12-02 09:25:54",
+            "ttl": 0,
+            "snmpName": "",
+            "snmpDescription": "",
+            "openPorts": [],
+            "discoveryTime": "2025-12-02 09:25:54"
+        },
+        {
+            "ip": "10.1.1.140",
+            "mac": "ce:c1:11:45:ce:a3",
+            "status": "online",
+            "manufacturer": "Desconhecido",
+            "role": "Roteador",
+            "firstSeen": "2025-12-02 09:25:54",
+            "ttl": 64,
+            "snmpName": "",
+            "snmpDescription": "",
+            "openPorts": [],
+            "discoveryTime": "2025-12-02 09:25:54"
+        }
+    ]
+}

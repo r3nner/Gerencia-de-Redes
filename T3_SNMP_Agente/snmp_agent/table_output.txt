@@ -1,0 +1,13 @@
+SNMP table: AUTO-DISCOVERY-MIB::deviceTable
+
+ index deviceIpAddress  deviceMacAddress deviceStatus deviceManufacturer             deviceRole deviceFirstSeen deviceTTL deviceSNMPName deviceOpenPorts
+     1     192.168.0.1 06:02:B8:24:1B:48       online       Desconhecido               Roteador    0:0:00:00.00        64                         80,443
+     2     192.168.0.2 0A:11:22:33:44:55       online       Desconhecido    Switch Gerenciável    0:0:00:01.00        64      switch-01          22,161
+     3     192.168.0.3 0A:11:22:33:44:66       online       Desconhecido           Servidor Web    0:0:00:01.00        64         web-01          80,443
+     4     192.168.0.4 0A:11:22:33:44:77       online       Desconhecido       Servidor Windows    0:0:00:01.00        64         win-01            3389
+     5     192.168.0.5 0A:11:22:33:44:88       online       Desconhecido         Servidor Linux    0:0:00:01.00        64       linux-01              22
+     6     192.168.0.6 0A:11:22:33:44:99       online       Desconhecido           Access Point    0:0:00:02.00        64          ap-01              80
+     7     192.168.0.7 0A:11:22:33:44:AA       online       Desconhecido         Servidor Banco    0:0:00:02.00        64          db-01            5432
+     8     192.168.0.8 0A:11:22:33:44:BB       online       Desconhecido   Servidor Aplicação    0:0:00:02.00        64         app-01            8080
+     9     192.168.0.9 0A:11:22:33:44:CC       online       Desconhecido        Servidor Backup    0:0:00:02.00        64      backup-01             873
+    10    192.168.0.10 0A:11:22:33:44:DD       online       Desconhecido Servidor Monitoramento    0:0:00:02.00        64     monitor-01        161,3000

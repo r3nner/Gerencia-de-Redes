@@ -1,0 +1,196 @@
+
+============================================================
+     AGENTE SNMP - AUTO-DISCOVERY-MIB
+     Versão 1.0 - Protocolo AgentX
+============================================================
+
+[INFO] Criando agente SNMP...
+[OK] Agente SNMP criado: AutoDiscoveryAgent
+[OK] MIB carregada: /home/andre/Documents/Andre/4_Semestre/Gerenciamento_de_Redes_A/t1_Autodescoberta/snmp_agent/AUTO-DISCOVERY-MIB.txt
+[OK] ✓ Agente criado com sucesso
+[INFO] Registrando OIDs da MIB...
+[INFO] Registrando OIDs da MIB...
+[OK] 7 OIDs registrados com sucesso
+[OK] 6 variáveis escalares
+[OK] 1 tabela com 9 colunas
+[OK] ✓ OIDs registrados
+
+[INFO] Iniciando agente SNMP...
+[INFO] Conectando ao master agent em tcp:localhost:705
+[Info] NET-SNMP version 5.9.4.pre2 AgentX subagent connected
+[Error] registering pdu failed: 263!
+[Error] registering pdu failed: 263!
+[Error] registering pdu failed: 263!
+[Error] registering pdu failed: 263!
+[Error] registering pdu failed: 263!
+[Error] registering pdu failed: 263!
+[Error] registering pdu failed: 263!
+[OK] ✓ Conectado ao snmpd via protocolo AgentX
+[OK] ✓ Agente registrado no master agent
+[INFO] Carregando dados iniciais de status.json...
+[INFO] Tabela atualizada: 1 dispositivos
+[OK] ✓ Dados iniciais carregados
+[INFO] Thread de atualização iniciada (intervalo: 5s)
+[OK] ✓ Thread de atualização iniciada
+
+============================================================
+AGENTE SNMP ATIVO - Aguardando requisições...
+Pressione Ctrl+C para encerrar
+============================================================
+
+[INFO] Tabela atualizada: 1 dispositivos
+[INFO] Tabela atualizada: 1 dispositivos
+[INFO] Tabela atualizada: 1 dispositivos
+[INFO] Tabela atualizada: 1 dispositivos
+[INFO] Tabela atualizada: 1 dispositivos
+[INFO] Tabela atualizada: 1 dispositivos
+[INFO] Tabela atualizada: 1 dispositivos
+[INFO] Tabela atualizada: 1 dispositivos
+[INFO] Tabela atualizada: 1 dispositivos
+[INFO] Tabela atualizada: 1 dispositivos
+[INFO] Tabela atualizada: 1 dispositivos
+[INFO] Tabela atualizada: 1 dispositivos
+[INFO] Thread ativa - 12 atualizações realizadas
+[INFO] Tabela atualizada: 1 dispositivos
+[INFO] Tabela atualizada: 1 dispositivos
+[INFO] Tabela atualizada: 1 dispositivos
+[INFO] Tabela atualizada: 1 dispositivos
+[INFO] Tabela atualizada: 1 dispositivos
+[INFO] Tabela atualizada: 1 dispositivos
+[INFO] Tabela atualizada: 1 dispositivos
+[INFO] Tabela atualizada: 1 dispositivos
+[INFO] Tabela atualizada: 1 dispositivos
+[INFO] Tabela atualizada: 1 dispositivos
+[INFO] Tabela atualizada: 1 dispositivos
+[INFO] Tabela atualizada: 1 dispositivos
+[INFO] Thread ativa - 24 atualizações realizadas
+[INFO] Tabela atualizada: 1 dispositivos
+[INFO] Tabela atualizada: 1 dispositivos
+[INFO] Tabela atualizada: 1 dispositivos
+[INFO] Tabela atualizada: 1 dispositivos
+[INFO] Tabela atualizada: 1 dispositivos
+[INFO] Tabela atualizada: 1 dispositivos
+[INFO] Tabela atualizada: 1 dispositivos
+[INFO] Tabela atualizada: 1 dispositivos
+[INFO] Tabela atualizada: 1 dispositivos
+[INFO] Tabela atualizada: 1 dispositivos
+[INFO] Tabela atualizada: 1 dispositivos
+[INFO] Tabela atualizada: 1 dispositivos
+[INFO] Thread ativa - 36 atualizações realizadas
+[INFO] Tabela atualizada: 1 dispositivos
+[INFO] Tabela atualizada: 1 dispositivos
+[INFO] Tabela atualizada: 1 dispositivos
+[INFO] Tabela atualizada: 1 dispositivos
+[INFO] Tabela atualizada: 1 dispositivos
+[INFO] Tabela atualizada: 1 dispositivos
+[INFO] Tabela atualizada: 1 dispositivos
+[INFO] Tabela atualizada: 8 dispositivos
+[INFO] Tabela atualizada: 8 dispositivos
+[INFO] Tabela atualizada: 8 dispositivos
+[INFO] Tabela atualizada: 8 dispositivos
+[INFO] Tabela atualizada: 8 dispositivos
+[INFO] Thread ativa - 48 atualizações realizadas
+[INFO] Tabela atualizada: 8 dispositivos
+[INFO] Tabela atualizada: 8 dispositivos
+[INFO] Tabela atualizada: 8 dispositivos
+[INFO] Tabela atualizada: 8 dispositivos
+[INFO] Tabela atualizada: 8 dispositivos
+[INFO] Tabela atualizada: 8 dispositivos
+[INFO] Tabela atualizada: 8 dispositivos
+[INFO] Tabela atualizada: 8 dispositivos
+[INFO] Tabela atualizada: 8 dispositivos
+[INFO] Tabela atualizada: 8 dispositivos
+[INFO] Tabela atualizada: 8 dispositivos
+[INFO] Tabela atualizada: 8 dispositivos
+[INFO] Thread ativa - 60 atualizações realizadas
+[INFO] Tabela atualizada: 8 dispositivos
+[INFO] Tabela atualizada: 8 dispositivos
+[INFO] Tabela atualizada: 8 dispositivos
+[INFO] Tabela atualizada: 8 dispositivos
+[INFO] Tabela atualizada: 8 dispositivos
+[INFO] Tabela atualizada: 8 dispositivos
+[INFO] Tabela atualizada: 8 dispositivos
+[INFO] Tabela atualizada: 8 dispositivos
+[INFO] Tabela atualizada: 8 dispositivos
+[INFO] Tabela atualizada: 12 dispositivos
+[INFO] Tabela atualizada: 12 dispositivos
+[INFO] Tabela atualizada: 12 dispositivos
+[INFO] Thread ativa - 72 atualizações realizadas
+[INFO] Tabela atualizada: 12 dispositivos
+[INFO] Tabela atualizada: 12 dispositivos
+[INFO] Tabela atualizada: 12 dispositivos
+[INFO] Tabela atualizada: 12 dispositivos
+[INFO] Tabela atualizada: 12 dispositivos
+[INFO] Tabela atualizada: 12 dispositivos
+[INFO] Tabela atualizada: 12 dispositivos
+[INFO] Tabela atualizada: 12 dispositivos
+[INFO] Tabela atualizada: 12 dispositivos
+[INFO] Tabela atualizada: 12 dispositivos
+[INFO] Tabela atualizada: 12 dispositivos
+[INFO] Tabela atualizada: 12 dispositivos
+[INFO] Thread ativa - 84 atualizações realizadas
+[INFO] Tabela atualizada: 12 dispositivos
+[INFO] Tabela atualizada: 12 dispositivos
+[INFO] Tabela atualizada: 12 dispositivos
+[INFO] Tabela atualizada: 12 dispositivos
+[INFO] Tabela atualizada: 12 dispositivos
+[INFO] Tabela atualizada: 12 dispositivos
+[INFO] Tabela atualizada: 12 dispositivos
+[INFO] Tabela atualizada: 12 dispositivos
+[INFO] Tabela atualizada: 11 dispositivos
+[INFO] Tabela atualizada: 11 dispositivos
+[INFO] Tabela atualizada: 11 dispositivos
+[INFO] Tabela atualizada: 11 dispositivos
+[INFO] Thread ativa - 96 atualizações realizadas
+[INFO] Tabela atualizada: 11 dispositivos
+[INFO] Tabela atualizada: 11 dispositivos
+[INFO] Tabela atualizada: 11 dispositivos
+[INFO] Tabela atualizada: 11 dispositivos
+[INFO] Tabela atualizada: 11 dispositivos
+[INFO] Tabela atualizada: 11 dispositivos
+[INFO] Tabela atualizada: 11 dispositivos
+[INFO] Tabela atualizada: 11 dispositivos
+[INFO] Tabela atualizada: 11 dispositivos
+[INFO] Tabela atualizada: 11 dispositivos
+[INFO] Tabela atualizada: 11 dispositivos
+[INFO] Tabela atualizada: 11 dispositivos
+[INFO] Thread ativa - 108 atualizações realizadas
+[INFO] Tabela atualizada: 11 dispositivos
+[INFO] Tabela atualizada: 11 dispositivos
+[INFO] Tabela atualizada: 11 dispositivos
+[INFO] Tabela atualizada: 11 dispositivos
+[INFO] Tabela atualizada: 11 dispositivos
+[INFO] Tabela atualizada: 11 dispositivos
+[INFO] Tabela atualizada: 11 dispositivos
+[INFO] Tabela atualizada: 11 dispositivos
+[INFO] Tabela atualizada: 12 dispositivos
+[INFO] Tabela atualizada: 12 dispositivos
+[INFO] Tabela atualizada: 12 dispositivos
+[INFO] Tabela atualizada: 12 dispositivos
+[INFO] Thread ativa - 120 atualizações realizadas
+[INFO] Tabela atualizada: 12 dispositivos
+[INFO] Tabela atualizada: 12 dispositivos
+[INFO] Tabela atualizada: 12 dispositivos
+[INFO] Tabela atualizada: 12 dispositivos
+[INFO] Tabela atualizada: 12 dispositivos
+[INFO] Tabela atualizada: 12 dispositivos
+[INFO] Tabela atualizada: 12 dispositivos
+[INFO] Tabela atualizada: 12 dispositivos
+[INFO] Tabela atualizada: 12 dispositivos
+[INFO] Tabela atualizada: 12 dispositivos
+[INFO] Tabela atualizada: 12 dispositivos
+[INFO] Tabela atualizada: 12 dispositivos
+[INFO] Thread ativa - 132 atualizações realizadas
+[INFO] Tabela atualizada: 12 dispositivos
+[INFO] Tabela atualizada: 12 dispositivos
+[INFO] Tabela atualizada: 12 dispositivos
+[INFO] Tabela atualizada: 12 dispositivos
+[INFO] Tabela atualizada: 12 dispositivos
+[INFO] Tabela atualizada: 12 dispositivos
+[INFO] Tabela atualizada: 12 dispositivos
+[INFO] Tabela atualizada: 10 dispositivos
+[INFO] Tabela atualizada: 10 dispositivos
+[INFO] Tabela atualizada: 10 dispositivos
+[INFO] Tabela atualizada: 10 dispositivos
+[INFO] Tabela atualizada: 10 dispositivos
+[INFO] Thread ativa - 144 atualizações realizadas
